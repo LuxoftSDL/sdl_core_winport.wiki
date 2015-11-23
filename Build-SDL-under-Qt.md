@@ -9,6 +9,7 @@ one by one
 * Install [Qt framework](http://download.qt.io/official_releases/online_installers/qt-unified-windows-x86-online.exe) Create new environment variable called `QT_HOME_DIR` and assign your qt install dir to this variable. I.e `set QT_HOME_DIR=C:\Qt`
 * Download and install [python](https://www.python.org/ftp/python/2.7.10/python-2.7.10.msi) and add it to the `Path`
 environment variable
+* Download and install [perl](http://www.activestate.com/activeperl/downloads/thank-you?dl=http://downloads.activestate.com/ActivePerl/releases/5.20.2.2002/ActivePerl-5.20.2.2002-MSWin32-x86-64int-299195.msi). Add it to 'Path'
 
 ## Not required software
 * [Doxygen] (http://sourceforge.net/projects/doxygen/files/latest/download) also  add it to `Path` envronment variable
