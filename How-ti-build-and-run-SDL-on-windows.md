@@ -1,15 +1,20 @@
 # Configurate environment for `Qt` building 
 
-In order to build under Qt platform you need to install next software:
+##Common steps for Windows an Qt platforms
 
 * Download and install [Cmake](https://cmake.org/files/v3.2/cmake-3.2.3-win32-x86.exe)<br>
 Note: it will ask you about adding to the `Path` environment variable. Press `Yes`.
-* Next install [Visual Studio 2010](http://download.microsoft.com/download/C/3/1/C3171EE9-20C4-4B7F-9D47-584D0BBFB0A1/VS2010ExpressRUS.iso) and [SP1](https://www.microsoft.com/en-us/download/confirmation.aspx?id=23691)
-one by one
-* Install [Qt framework](http://download.qt.io/official_releases/online_installers/qt-unified-windows-x86-online.exe) Create new environment variable called `QT_HOME_DIR` and assign your qt install dir to this variable. I.e `set QT_HOME_DIR=C:\Qt`
 * Download and install [python](https://www.python.org/ftp/python/2.7.10/python-2.7.10.msi) and add it to the `Path`
 environment variable
 * Download and install [perl](http://www.activestate.com/activeperl/downloads/thank-you?dl=http://downloads.activestate.com/ActivePerl/releases/5.20.2.2002/ActivePerl-5.20.2.2002-MSWin32-x86-64int-299195.msi). Add it to 'Path'
+
+### Windows specific:
+* Install [Visual Studion 2013](http://www.microsoft.com/ru-ru/download/confirmation.aspx?id=44914)
+
+###Qt specific:
+* Next install [Visual Studio 2010](http://download.microsoft.com/download/C/3/1/C3171EE9-20C4-4B7F-9D47-584D0BBFB0A1/VS2010ExpressRUS.iso) and [SP1](https://www.microsoft.com/en-us/download/confirmation.aspx?id=23691)
+one by one
+* Install [Qt framework](http://download.qt.io/official_releases/online_installers/qt-unified-windows-x86-online.exe) Create new environment variable called `QT_HOME_DIR` and assign your qt install dir to this variable. I.e `set QT_HOME_DIR=C:\Qt`
 
 ## Not required software
 * [Doxygen] (http://sourceforge.net/projects/doxygen/files/latest/download) also  add it to `Path` envronment variable
