@@ -1,4 +1,4 @@
-# Configurate environment for `Qt` building 
+# Configurate environment for building 
 
 ##Common steps for Windows an Qt platforms
 
