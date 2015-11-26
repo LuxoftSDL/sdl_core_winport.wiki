@@ -11,6 +11,9 @@ environment variable
 
 ### Windows specific:
 * Install [Visual Studion 2013](http://www.microsoft.com/ru-ru/download/confirmation.aspx?id=44914)
+* Usb driver instalation:
+    * Download [Usb driver installer](http://zadig.akeo.ie/downloads/zadig_2.1.2.exe)
+    * Run it and pick the WinUSB (v6.1.7600.16385) driver, then press install button.
 
 ###Qt specific:
 * Next install [Visual Studio 2010](http://download.microsoft.com/download/C/3/1/C3171EE9-20C4-4B7F-9D47-584D0BBFB0A1/VS2010ExpressRUS.iso) and [SP1](https://www.microsoft.com/en-us/download/confirmation.aspx?id=23691)
