@@ -26,3 +26,10 @@ environment variable
 
 ## Not required software
 * [Doxygen] (http://sourceforge.net/projects/doxygen/files/latest/download) also  add it to `Path` envronment variable
+
+# Run steps
+
+* Download and install [Visual C++ Redistributable] (https://www.microsoft.com/en-us/download/details.aspx?id=40784)
+* Clone [Web HMI] (https://github.com/LuxoftSDL/sdl_hmi.git)
+* Open `index.html` from Web HMI repository using Google Chrome browser
+* Run smartDeviceLink.exe file
