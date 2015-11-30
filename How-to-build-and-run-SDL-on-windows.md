@@ -11,6 +11,7 @@ environment variable
 
 ### Windows specific:
 * Install [Visual Studion 2013](http://www.microsoft.com/ru-ru/download/confirmation.aspx?id=44914)
+* Install [Visual C++ Redistributable](https://www.microsoft.com/en-us/download/details.aspx?id=40784)
 * Usb driver instalation:
     * Download [Usb driver installer](http://zadig.akeo.ie/downloads/zadig_2.1.2.exe)
     * Run it and pick the WinUSB (v6.1.7600.16385) driver, then press install button.
