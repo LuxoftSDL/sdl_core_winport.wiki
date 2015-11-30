@@ -14,7 +14,10 @@ environment variable
 * Install [Visual C++ Redistributable](https://www.microsoft.com/en-us/download/details.aspx?id=40784)
 * Usb driver instalation:
     * Download [Usb driver installer](http://zadig.akeo.ie/downloads/zadig_2.1.2.exe)
-    * Run it and pick the WinUSB (v6.1.7600.16385) driver, then press install button.
+    * Run it and check Options -> List all devices
+    * Connect the cell phone to the PС with the USB cable
+    * In the list choose your cell phone
+    * Pick the WinUSB (v6.1.7600.16385) driver for the cell phone. If there was some driver already (field Driver is not empty), then reinstall it. _Note_: For some cell phones (e.g. Nexus 4) it's not enough to install only one driver. Check the list of devises and ensure that there are no devices without drives. In the Nexus4 case there was "Android Interface ..."
 
 ###Qt specific:
 * Install [Visual Studio 2010](http://download.microsoft.com/download/C/3/1/C3171EE9-20C4-4B7F-9D47-584D0BBFB0A1/VS2010ExpressRUS.iso)
