@@ -29,7 +29,7 @@ environment variable
 
 # Run steps
 
-* Download and install [Visual C++ Redistributable] (https://www.microsoft.com/en-us/download/details.aspx?id=40784)
+* Download and install [Visual C++ Redistributable] (https://www.microsoft.com/en-us/download/details.aspx?id=40784), in case it has been instaled during previous steps.
 * Clone [Web HMI] (https://github.com/LuxoftSDL/sdl_hmi.git)
 * Open `index.html` from Web HMI repository using Google Chrome browser
 * Run smartDeviceLink.exe file
