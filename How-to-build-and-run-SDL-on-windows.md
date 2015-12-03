@@ -36,6 +36,16 @@ environment variable
 
 # Build and run
 
+##Common steps:
+
+* Fork and clone repository
+
 ##Build with Visual Studio
+
+* Go to directory with cloned repository
+* Run either prop2010x64 to generate solution for Visual Studio 2010 or prop2013x64 to prepare solution for Visual Studio 2013
+* After scrip execution finish, go to build directory which is located one directory upper and run smartDeviceLinkCore.sln file
+* Set smartDeviceLink project as a startup and pres `ctrl+alt+F7` to run solution building process
+* After building done the executable file will be located in `%BUILD_DIR%\src\appMain\Debug|Release\`
 
 ##Build for Qt framework
