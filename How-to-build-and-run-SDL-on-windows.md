@@ -33,3 +33,9 @@ environment variable
 * Clone [Web HMI] (https://github.com/LuxoftSDL/sdl_hmi.git)
 * Open `index.html` from Web HMI repository using Google Chrome browser
 * Run smartDeviceLink.exe file
+
+# Build and run
+
+##Build with Visual Studio
+
+##Build for Qt framework
