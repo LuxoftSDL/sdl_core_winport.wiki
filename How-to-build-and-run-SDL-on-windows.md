@@ -10,7 +10,7 @@ environment variable
 * Download [sqlite3](https://www.sqlite.org/2015/sqlite-amalgamation-3090200.zip). Set `SQLITE_DIR` environment variable.
 
 ### Windows specific:
-* Install [Visual Studion 2013](http://www.microsoft.com/en-us/download/confirmation.aspx?id=44914)
+* Install [Visual Studio 2013](https://www.microsoft.com/en-us/download/confirmation.aspx?id=44914)
 * Install [Visual C++ Redistributable](https://www.microsoft.com/en-us/download/details.aspx?id=40784)
 * Usb driver instalation:
     * Download [Usb driver installer](http://zadig.akeo.ie/downloads/zadig_2.1.2.exe)
