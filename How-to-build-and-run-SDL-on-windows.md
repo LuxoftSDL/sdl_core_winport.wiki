@@ -37,7 +37,9 @@ environment variable
 * Set smartDeviceLink project as a startup and pres `ctrl+alt+F7` to run solution building process
 * After building done the executable file will be located in `%BUILD_DIR%\src\appMain\Debug|Release\`
 
-### Steps for Qtplatform
+### Steps for Qt platform
+
+* -------------
 
 ## Run
 
