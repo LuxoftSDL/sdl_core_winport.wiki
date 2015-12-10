@@ -11,6 +11,7 @@ environment variable
 ### Windows specific:
 * Download [sqlite3](https://www.sqlite.org/2015/sqlite-amalgamation-3090200.zip). Set `SQLITE_DIR` environment variable.
 * Install [Visual Studio 2013](https://www.microsoft.com/en-us/download/confirmation.aspx?id=44914)
+* Install [Windows SDK 7.1](https://www.microsoft.com/en-us/download/details.aspx?id=8442)
 * Usb driver instalation:
     * Download [Usb driver installer](http://zadig.akeo.ie/downloads/zadig_2.1.2.exe)
     * Run it and check Options -> List all devices
