@@ -1,6 +1,6 @@
 # Configurate environment for building 
 
-### Common steps for Windows and Qt platforms
+### Common steps for Windows and Qt platforms:
 
 * Download and install [Cmake](https://cmake.org/files/v3.2/cmake-3.2.3-win32-x86.exe)<br>
 Note: it will ask you about adding to the `Path` environment variable. Press `Yes`.
@@ -24,7 +24,7 @@ environment variable
 * Then install [Visual Studio SP1](https://www.microsoft.com/en-us/download/confirmation.aspx?id=23691)
 * Install [Qt framework](http://download.qt.io/official_releases/online_installers/qt-unified-windows-x86-online.exe) Create new environment variable called `QT_HOME_DIR` and assign your qt install dir to this variable. I.e `set QT_HOME_DIR=C:\Qt`
 
-## Not required software
+## Not required software:
 * [Doxygen] (http://sourceforge.net/projects/doxygen/files/latest/download) also  add it to `Path` envronment variable
 
 # Run steps
