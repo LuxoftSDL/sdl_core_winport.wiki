@@ -61,5 +61,5 @@ environment variable
 
 ### Steps for Qt platform
 
-* Download and install [Visual C++ 2010 Redistributable] (https://www.microsoft.com/en-us/download/details.aspx?id=40784) in case it has not been instaled during previous steps
+* Download and install [Visual C++ 2010 Redistributable] (https://www.microsoft.com/en-us/download/details.aspx?id=5555) in case it has not been instaled during previous steps
 * Run smartDeviceLink.exe file
