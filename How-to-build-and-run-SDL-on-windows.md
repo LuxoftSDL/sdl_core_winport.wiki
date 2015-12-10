@@ -1,6 +1,6 @@
 # Configurate environment for building 
 
-##Common steps for Windows and Qt platforms
+### Common steps for Windows and Qt platforms
 
 * Download and install [Cmake](https://cmake.org/files/v3.2/cmake-3.2.3-win32-x86.exe)<br>
 Note: it will ask you about adding to the `Path` environment variable. Press `Yes`.
