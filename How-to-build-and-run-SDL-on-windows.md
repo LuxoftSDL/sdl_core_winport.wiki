@@ -12,12 +12,6 @@ environment variable
 * Download [sqlite3](https://www.sqlite.org/2015/sqlite-amalgamation-3090200.zip). Set `SQLITE_DIR` environment variable.
 * Install [Visual Studio 2013](https://www.microsoft.com/en-us/download/confirmation.aspx?id=44914)
 * Install [Windows SDK 7.1](https://www.microsoft.com/en-us/download/details.aspx?id=8442)
-* Usb driver instalation:
-    * Download [Usb driver installer](http://zadig.akeo.ie/downloads/zadig_2.1.2.exe)
-    * Run it and check Options -> List all devices
-    * Connect the cell phone to the PС with the USB cable
-    * In the list choose your cell phone
-    * Pick the WinUSB (v6.1.7600.16385) driver for the cell phone. If there was some driver already (field Driver is not empty), then reinstall it. _Note_: For some cell phones (e.g. Nexus 4) it's not enough to install only one driver. Check the list of devises and ensure that there are no devices without drives. In the Nexus4 case there was "Android Interface ..."
 
 ### Qt specific:
 * Install [Visual Studio 2010](http://go.microsoft.com/?linkid=9709969)
@@ -33,6 +27,12 @@ environment variable
 * Clone [Web HMI] (https://github.com/LuxoftSDL/sdl_hmi.git)
 * Open `index.html` from Web HMI repository using Google Chrome browser
 * Run smartDeviceLink.exe file
+* Usb driver instalation:
+    * Download [Usb driver installer](http://zadig.akeo.ie/downloads/zadig_2.1.2.exe)
+    * Run it and check Options -> List all devices
+    * Connect the cell phone to the PС with the USB cable
+    * In the list choose your cell phone
+    * Pick the WinUSB (v6.1.7600.16385) driver for the cell phone. If there was some driver already (field Driver is not empty), then reinstall it. _Note_: For some cell phones (e.g. Nexus 4) it's not enough to install only one driver. Check the list of devises and ensure that there are no devices without drives. In the Nexus4 case there was "Android Interface ..."
 
 # Build and run
 
