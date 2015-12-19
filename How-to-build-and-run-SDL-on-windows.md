@@ -1,4 +1,4 @@
-# Build and run steps
+# Build
 
 ## Environment configuration
 
@@ -11,7 +11,7 @@ environment variable
 * Download and install [perl](http://www.activestate.com/activeperl/downloads/thank-you?dl=http://downloads.activestate.com/ActivePerl/releases/5.20.2.2002/ActivePerl-5.20.2.2002-MSWin32-x86-64int-299195.msi). Add it to 'Path'
 
 ### Steps for Windows platform
-* Download [sqlite3](https://www.sqlite.org/2015/sqlite-amalgamation-3090200.zip). Set `SQLITE_DIR` environment variable.
+* Download [sqlite3 sources](https://www.sqlite.org/2015/sqlite-amalgamation-3090200.zip) and [sqlite3 binaries](https://www.sqlite.org/2015/sqlite-dll-win64-x64-3090200.zip). Extract all files to the same directory. Create new  environment variable `SQLITE_DIR` and assign path where sqlite sources and binaries were extracted to this variable.
 * Install [Visual Studio 2013](https://www.microsoft.com/en-us/download/confirmation.aspx?id=44914)
 * Install [Windows SDK 7.1](https://www.microsoft.com/en-us/download/details.aspx?id=8442)
 
@@ -43,14 +43,14 @@ By default "Debug" build is used. To build the "Release" add the cmake "-DCMAKE_
 
 * *TODO: finish*
 
-## Run
+# Run
 
-### Common steps for Windows and Qt platforms
+## Common steps for Windows and Qt platforms
 
 * Clone [Web HMI] (https://github.com/LuxoftSDL/sdl_hmi.git)
 * Open `index.html` from Web HMI repository using Google Chrome browser
 
-### Steps for Windows platform
+## Steps for Windows platform
 
 * Usb driver instalation:
     * Download [Usb driver installer](http://zadig.akeo.ie/downloads/zadig_2.1.2.exe)
@@ -61,7 +61,7 @@ By default "Debug" build is used. To build the "Release" add the cmake "-DCMAKE_
 * Download and install [Visual C++ 2013 Redistributable] (https://www.microsoft.com/en-us/download/details.aspx?id=40784) in case it has not been instaled during previous steps
 * Run smartDeviceLink.exe file
 
-### Steps for Qt platform
+## Steps for Qt platform
 
 * Download and install [Visual C++ 2010 Redistributable] (https://www.microsoft.com/en-us/download/details.aspx?id=5555) in case it has not been instaled during previous steps
 * Run smartDeviceLink.exe file
