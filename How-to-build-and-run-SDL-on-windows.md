@@ -57,7 +57,7 @@ By default "Debug" build is used. To build the "Release" add the cmake "-DCMAKE_
     * Run it and check Options -> List all devices
     * Connect the cell phone to the PС with the USB cable
     * In the list choose your cell phone
-    * Pick the WinUSB (v6.1.7600.16385) driver for the cell phone. If there was some driver already (field Driver is not empty), then reinstall it. _Note_: For some cell phones (e.g. Nexus 4) it's not enough to install only one driver. Check the list of devises and ensure that there are no devices without drives. In the Nexus4 case there was "Android Interface ..."
+    * Pick the WinUSB (v6.1.7600.16385) driver for the cell phone. If there was some driver already (field Driver is not empty), then reinstall it. See [usb notes](USB-transport-notes) for additional info.
 * Download and install [Visual C++ 2013 Redistributable] (https://www.microsoft.com/en-us/download/details.aspx?id=40784) in case it has not been instaled during previous steps
 * Run smartDeviceLink.exe file
 
