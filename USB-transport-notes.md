@@ -11,7 +11,7 @@ But after the update we don't see the device. This can be unacceptable in some u
 ##Tested devices
  
 Devices which work via USB:
-- Nuxus 4
+- Nexus 4
 - Samsung Galaxy S4 mini
  
 Devices which don't work. Win drivers were updated, but SDL doesn't register them. There is no message transfer.
