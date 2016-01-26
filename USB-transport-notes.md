@@ -17,7 +17,6 @@ Devices which work via USB:
  
 Devices which don't work. Win drivers were updated, but SDL doesn't register them. There is no message transfer.
 - Alcatel OneTouch
-- Sony Xperia C2305
  
 Devices which don't work. There are no win drivers
 - Acer S500
