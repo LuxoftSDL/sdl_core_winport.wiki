@@ -13,6 +13,7 @@ But after the update we don't see the device. This can be unacceptable in some u
 Devices which work via USB:
 - Nexus 4
 - Samsung Galaxy S4 mini
+- Sony Xperia C2305
  
 Devices which don't work. Win drivers were updated, but SDL doesn't register them. There is no message transfer.
 - Alcatel OneTouch
