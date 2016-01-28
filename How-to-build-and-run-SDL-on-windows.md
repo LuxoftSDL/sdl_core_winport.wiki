@@ -41,7 +41,7 @@ environment variable
 
 By default "Debug" build is used. To build the "Release" add the cmake 
 ```
--DCMAKE_BUILD_TYPE=Release"
+-DCMAKE_BUILD_TYPE=Release
 ```
 parameter to the cmake arguments in the Qt Creator.
 
