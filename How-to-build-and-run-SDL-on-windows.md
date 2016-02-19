@@ -27,7 +27,7 @@ environment variable
 
 ### Common steps for Windows and Qt platforms
 
-* Clone [SDL] repository (https://github.com/LuxoftSDL/sdl_core_winport.git)
+* Clone [SDL](https://github.com/LuxoftSDL/sdl_core_winport.git) repository
 
 ### Steps for Windows platform
 
