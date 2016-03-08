@@ -39,11 +39,10 @@ environment variable
 
 ### Steps for Qt platform
 
-By default "Debug" build is used. To build the "Release" add the cmake 
+By default "Debug" build is used. To build the "Release" add the cmake parameter to the cmake arguments in the Qt Creator:
 ```
 -DCMAKE_BUILD_TYPE=Release
 ```
-parameter to the cmake arguments in the Qt Creator.
 
 * *TODO: finish*
 
