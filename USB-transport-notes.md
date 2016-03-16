@@ -11,6 +11,7 @@ But after the update we don't see the device. This can be unacceptable in some u
 ##Tested devices
  
 Devices which work via USB:
+- HTC One
 - Nexus 4
 - Samsung Galaxy S4 mini
 - Sony Xperia C2305
