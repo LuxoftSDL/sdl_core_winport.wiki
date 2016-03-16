@@ -112,5 +112,7 @@ After all drivers were installed and "SyncProxy" service was allowed the SPT wil
 
 There should be one paired device.
 
-Tested with next devices:
+Tested and expected to work on next devices:
 - Alcatel OneTouch
+- Acer S500
+- Nexus 4
