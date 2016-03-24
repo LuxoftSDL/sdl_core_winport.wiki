@@ -74,7 +74,7 @@ To setup the DEBUG build use:
 * Bluetooth setup notes are [here](Bluetooth-transport-notes).
 * Run SDL
     * To run in the IDE just click run button. Or buttons F5(with debugging, Debug version) or Ctrl+F5(without debugging, Debug\Release versions)
-    * To run from the console do next. Go to the `%BUILD_DIR%\src\appMain\Debug|Release\` and copy the executable to the upper directory `%BUILD_DIR%\src\appMain` where all required additional files are placed.
+    * To run from the console do next. Go to the `%BUILD_DIR%\src\appMain\Debug|Release\` and copy the executable to the upper directory `%BUILD_DIR%\src\appMain` where all required additional files are placed. Launch the `smartDeviceLinkCore.exe` from the `%BUILD_DIR%\src\appMain` directory.
 
 ## Steps for Qt platform
 
