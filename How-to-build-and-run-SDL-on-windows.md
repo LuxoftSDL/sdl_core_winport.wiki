@@ -72,7 +72,9 @@ To setup the DEBUG build use:
     * Pick the WinUSB (v6.1.7600.16385) driver for the cell phone. If there was some driver already (field Driver is not empty), then reinstall it. See [usb notes](USB-transport-notes) for additional info.
 * Download and install [Visual C++ 2013 Redistributable] (https://www.microsoft.com/en-us/download/details.aspx?id=40784) in case it has not been instaled during previous steps
 * Bluetooth setup notes are [here](Bluetooth-transport-notes).
-* Run smartDeviceLink.exe file
+* Run SDL
+    * To run in the IDE just click run button. Or buttons F5(with debugging, Debug version) or Ctrl+F5(without debugging, Debug\Release versions)
+    * To run from the console do next. Go to the `%BUILD_DIR%\src\appMain\Debug|Release\` and copy the executable to the upper directory `%BUILD_DIR%\src\appMain` where all required additional files are placed.
 
 ## Steps for Qt platform
 
