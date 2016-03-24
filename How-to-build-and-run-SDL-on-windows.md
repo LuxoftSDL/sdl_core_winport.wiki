@@ -84,7 +84,6 @@ Notes for developer:
 ## Steps for Qt platform
 
 * Download and install [Visual C++ 2010 Redistributable] (https://www.microsoft.com/en-us/download/details.aspx?id=5555) in case it has not been instaled during previous steps
-
 Notes for end-user:
     * just run the `smartDeviceLinkCore.exe` in the package.
 
