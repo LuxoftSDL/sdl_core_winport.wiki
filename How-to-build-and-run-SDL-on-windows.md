@@ -84,9 +84,11 @@ Notes for developer:
 ## Steps for Qt platform
 
 * Download and install [Visual C++ 2010 Redistributable] (https://www.microsoft.com/en-us/download/details.aspx?id=5555) in case it has not been instaled during previous steps
+
+###Run
 Notes for end-user:
-    * just run the `smartDeviceLinkCore.exe` in the package.
+* just run the `smartDeviceLinkCore.exe` in the package.
 
 Notes for developer:
-    * to run in the IDE just click run|debug buttons.
-    * To run from the console do next. Go to the `%BUILD_DIR%\src\appMain` and run `smartDeviceLinkCore.exe`. Make sure that Qt dlls are in your PATH or are placed near executable. List of required dlls which expected by executable: `Qt5Core.dll`, `Qt5Network.dll`, `Qt5Core.dll`, `sqldrivers\qsqlite.dll` (this one is expected to be in sub-directory)
+* to run in the IDE just click run|debug buttons.
+* To run from the console do next. Go to the `%BUILD_DIR%\src\appMain` and run `smartDeviceLinkCore.exe`. Make sure that Qt dlls are in your PATH or are placed near executable. List of required dlls which expected by executable: `Qt5Core.dll`, `Qt5Network.dll`, `Qt5Core.dll`, `sqldrivers\qsqlite.dll` (this one is expected to be in sub-directory)
