@@ -1,3 +1,6 @@
+# Prerequisites 
+- Windows 7 64-bits
+
 # Build
 
 ## Environment configuration
@@ -9,6 +12,7 @@ Note: it will ask you about adding to the `Path` environment variable. Press `Ye
 * Download and install [python](https://www.python.org/ftp/python/2.7.10/python-2.7.10.msi) and add it to the `Path`
 environment variable
 * Download and install [perl](http://www.activestate.com/activeperl/downloads/thank-you?dl=http://downloads.activestate.com/ActivePerl/releases/5.20.2.2002/ActivePerl-5.20.2.2002-MSWin32-x86-64int-299195.msi). Add it to 'Path'
+* Download and install [git](https://git-scm.com/download/win)
 
 ### Steps for Windows platform
 * Download [sqlite3 sources](https://www.sqlite.org/2015/sqlite-amalgamation-3090200.zip) and [sqlite3 binaries](https://www.sqlite.org/2015/sqlite-dll-win64-x64-3090200.zip). Extract all files to the same directory. Create new  environment variable `SDL_SQLITE_DIR` and assign path where sqlite sources and binaries were extracted to this variable.
