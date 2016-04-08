@@ -38,9 +38,10 @@ environment variable
 * Go to directory with cloned repository
 * Run setup_VS2013_x64.cmd to generate solution for Visual Studio 2013.
 **Note:** In case Visual Studio has been installed to non-default location -- modify path in .cmd file.
-**Note:**double click on file or run from windows command prompt. Do not run in "git bash".
+**Note:** Double click on file or run from windows command prompt. DO NOT run in "git bash".
 * After scrip execution finish, go to build directory which is located one directory upper and open smartDeviceLinkCore.sln file using Visual Studio 2013
-* Set smartDeviceLink project as a startup and pres `ctrl+alt+F7` to run solution building process
+* Set smartDeviceLinkCore project as a startup in order to be able to run or debug it from Visual Studio
+* Press `ctrl+alt+F7` to run solution building process in Visual Studio
 * After building done the executable file will be located in `%BUILD_DIR%\src\appMain\Debug|Release\`
 
 ### Steps for Qt platform
